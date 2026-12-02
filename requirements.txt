@@ -1,0 +1,17 @@
+minio
+prefect < 3
+pydantic
+pytest
+requests
+# From bodis project
+pandas
+geopandas
+shapely
+pyproj
+#gdal
+threedi-api-client
+threedi-scenario-downloader
+numpy
+
+# for prefect 2 compatibility
+anyio < 4.14.0

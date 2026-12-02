@@ -1,0 +1,9 @@
+[meta]
+uses_ansible = false
+uses_python = true
+meta_version = "0.7.dev0"
+project_name = "prefect-tema-demo"
+
+
+[money]
+project_number = "X0046.1"
